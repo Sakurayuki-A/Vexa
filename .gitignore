@@ -2,3 +2,4 @@
 /Vexa/target/
 *.pdb
 *.ilk
+/Vexa/artifacts/
