@@ -1,0 +1,4 @@
+/engine/
+/nv-glayer/target/
+*.pdb
+*.ilk

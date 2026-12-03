@@ -1,0 +1,18 @@
+[package]
+name = "vexa-demo"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+vexa-core = { workspace = true }
+vexa-text = { workspace = true }
+vexa-icons = { workspace = true }
+vexa-image = { workspace = true }
+vexa-wgpu = { workspace = true }
+vexa-winit = { workspace = true }
+wgpu = { workspace = true }
+pollster = { workspace = true }
+image = { workspace = true }
+env_logger = { workspace = true }

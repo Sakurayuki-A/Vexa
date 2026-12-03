@@ -1,0 +1,11 @@
+[package]
+name = "vexa-icons"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+vexa-core = { workspace = true }
+image = { workspace = true }
+resvg = { workspace = true }

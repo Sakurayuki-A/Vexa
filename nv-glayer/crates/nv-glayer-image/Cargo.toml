@@ -1,0 +1,10 @@
+[package]
+name = "vexa-image"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+vexa-core = { workspace = true }
+image = { workspace = true }
