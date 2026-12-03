@@ -1,0 +1,35 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/vexa-core",
+    "crates/vexa-text",
+    "crates/vexa-icons",
+    "crates/vexa-image",
+    "crates/vexa-wgpu",
+    "crates/vexa-winit",
+    "crates/vexa-demo",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+rust-version = "1.84"
+
+[workspace.dependencies]
+wgpu = "25"
+winit = "0.30.13"
+pollster = "1.0.1"
+bytemuck = { version = "1.25", features = ["derive"] }
+cosmic-text = "0.19"
+arboard = "3"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "bmp", "tga"] }
+resvg = "0.50"
+log = "0.4"
+env_logger = "0.11"
+vexa-core = { path = "crates/vexa-core" }
+vexa-text = { path = "crates/vexa-text" }
+vexa-icons = { path = "crates/vexa-icons" }
+vexa-image = { path = "crates/vexa-image" }
+vexa-wgpu = { path = "crates/vexa-wgpu" }
+vexa-winit = { path = "crates/vexa-winit" }
